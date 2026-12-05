@@ -1,0 +1,123 @@
+// Bluloco Light: UI theme ported from uloco.theme-bluloco-light (v3.10.0).
+{
+  "id": "bluloco-light",
+  "name": "Bluloco Light",
+  "kind": "light",
+  "tokens": {
+    // Surfaces
+    "--bg-app": "#f9f9f9",
+    "--bg-island": "#f9f9f9",
+    "--bg-frame": "#e8e8e8",
+    "--bg-elev": "#e8e8e8",
+    "--bg-popup": "#f9f9f9",
+    "--bg-floating-toolbar": "#f9f9f9",
+    "--bg-hover": "#f1f1f1",
+    "--bg-selected": "#d2ecff",
+    "--bg-selected-strong": "#b8e0ff",
+    "--bg-current-line": "#f1f1f1",
+    "--bg-debug-line": "#43db7644",
+    "--bg-backdrop": "#e8e8e8",
+    "--bg-input": "#f9f9f9",
+    "--bg-field": "#f9f9f9",
+    "--bg-dialog": "#f9f9f9",
+    "--bg-popup-inline": "#e8e8e8",
+    "--bg-popup-advertiser": "#e8e8e8",
+
+    // Lines
+    "--border": "#d5d7d8",
+    "--border-popup": "#d5d7d8",
+    "--border-strong": "#c2c4c7",
+    "--border-window": "#c2c4c7",
+    "--control-off": "#c2c4c7",
+
+    // Text
+    "--fg-strong": "#1e2024",
+    "--fg-emphasis": "#383a42",
+    "--fg": "#383a42",
+    "--fg-secondary": "#5c5f68",
+    "--fg-muted": "#727378",
+    "--fg-subtle": "#8a8b91",
+    "--fg-faint": "#a0a1a7",
+    "--fg-gutter": "#a0a1a7",
+    "--fg-icon": "#5c5f68",
+
+    // Accent
+    "--accent": "#0083c0",
+    "--fg-on-accent": "#ffffff",
+    "--link": "#0083c0",
+    "--link-hover": "#0099e1",
+    "--focus-ring-soft": "#0099e1",
+
+    // Charts
+    "--chart-series": "#d52753",
+    "--chart-series-secondary": "#df631c",
+
+    // Status
+    "--danger": "#d52753",
+    "--warning": "#df631c",
+    "--success": "#23974a",
+    "--info": "#0083c0",
+
+    // VCS
+    "--vcs-modified": "#0083c0",
+    "--vcs-added": "#23974a",
+    "--vcs-deleted": "#a05a48",
+    "--vcs-untracked": "#23974a",
+    "--vcs-ignored": "#a0a1a7",
+    "--vcs-conflict": "#d52753",
+    "--gutter-modified": "#0099e1",
+    "--gutter-added": "#3cbc66",
+    "--gutter-deleted": "#a05a48",
+    "--diff-modified": "#0099e122",
+    "--diff-inserted": "#1ef1531f",
+    "--diff-deleted": "#f33b5127",
+    "--diff-modified-stripe": "#0099e1",
+    "--diff-inserted-stripe": "#3cbc66",
+    "--diff-deleted-stripe": "#d52753",
+    "--diff-conflict-stripe": "#df631c",
+    "--diff-separator-wave": "var(--fg-subtle)",
+    "--bg-log-current-branch": "color-mix(in srgb, var(--accent) 8%, var(--bg-app))",
+
+    // Tabs & Trees
+    "--bg-tab-selected": "#f9f9f9",
+    "--border-tab-selected": "#0099e1",
+    "--bg-tab-selected-inactive": "#f1f1f1",
+    "--border-tab-selected-inactive": "#a0a1a7",
+    "--bg-tab-hover": "#f5f5f5",
+    "--border-editor-tabs": "#d5d7d8",
+    "--bg-tree-selected": "#00a7f528",
+    "--bg-tree-selected-inactive": "#f1f1f1",
+    "--bg-tree-hover": "#f1f1f1",
+
+    // Controls & Scrollbar
+    "--bg-control": "#eeeeee",
+    "--bg-control-hover": "#e8e8e8",
+    "--bg-active": "#d5d7d8",
+    "--bg-button-primary-hover": "#0099e1",
+    "--fg-button-primary": "#ffffff",
+    "--bg-button": "transparent",
+    "--border-button": "#d5d7d8",
+    "--bg-checkbox": "#f9f9f9",
+    "--border-checkbox": "#a0a1a7",
+    "--scrollbar-thumb": "#00000018",
+    "--scrollbar-thumb-hover": "#0000002e",
+    "--bg-tooltip": "#383a42",
+    "--fg-tooltip": "#f9f9f9",
+    "--border-tooltip": "#383a42",
+
+    // Search & Feedback
+    "--bg-search-match": "#99e5c2",
+    "--bg-search-match-current": "#6dd6a7",
+    "--fg-search-match": "#1e2024",
+    "--bg-list-match": "#99e5c2",
+    "--fg-list-match": "#1e2024",
+    "--bg-feedback-info": "#d2ecff",
+    "--border-feedback-info": "#0099e1",
+    "--bg-feedback-error": "#ffcccc",
+    "--border-feedback-error": "#ff2e3f",
+    "--bg-feedback-warning": "#ffcfab",
+    "--border-feedback-warning": "#ff8f3a",
+    "--bg-feedback-success": "#d9f7e3",
+    "--border-feedback-success": "#23974a"
+  }
+}

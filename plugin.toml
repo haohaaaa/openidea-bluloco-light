@@ -1,0 +1,12 @@
+id = "haohaaaa.bluloco-light"
+name = "Bluloco Light"
+version = "3.10.0"
+description = "Bluloco Light theme ported from VS Code (uloco.theme-bluloco-light)."
+authors = ["uloco", "haohaaaa"]
+license = "LGPL-3.0-only"
+engines.openidea = "^1.0"
+categories = ["themes"]
+
+[[contributes.themes]]
+path = "themes/bluloco-light.theme.json"
+editor-scheme = "themes/bluloco-light.scheme.json"
